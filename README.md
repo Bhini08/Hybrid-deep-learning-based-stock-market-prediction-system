@@ -55,6 +55,6 @@ The system uses multiple models like **SVR, LSTM, CNN, GAN, and Ensemble Learnin
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/your-username/stock-prediction.git
+git clone https://github.com/bhini08/stock-prediction.git
 cd stock-prediction
 pip install -r requirements.txt
